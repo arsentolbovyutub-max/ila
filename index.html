@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{font-family: sans-serif; display: flex; justify-content: center;}
+        .reviews{width: 450px; padding: 20px; border: 1px solid whitesmoke; border-radius: 8px; }
+        .reviews__summary{display: flex; align-items: center; gap: 10px;}
+        .reviews__summary h2{font-size: 40px; color: mediumpurple; margin: 0;}
+        .reviews__summary span{color: gold; font-size: 20px;}
+        .reviews__bar-now{display: flex; align-items: center; gap: 10px; margin: 5px 0;
+        color: gray; font-size: 14px;}
+        .reviews__bar-now span:first-child{width: 70px; color: gold;}
+        progress{flex: 1; height: 10px; accent-color: mediumpurple;}
+        .reviews__footer{text-align: center; color: gray; font-size: 12px; margin-top: 15px;}
+    </style>
+</head>
+<body>
+    <section class="reviews">
+        <div class="reviews__summary">
+            <h2 class="reviews__score">4.7</h2>
+            <span class="reviews__stars">★★★★★</span>
+        </div>
+        <div class="reviews__chart">
+            <div class="reviews__bar-now">
+                <span>★★★★★</span>
+                <progress value="67" max="100"></progress>
+                <span>67%</span>
+            </div>
+            <div class="reviews__bar-now">
+                <span>★★★★</span>
+                <progress value="23" max="100"></progress>
+                <span>32%</span>
+            </div>
+            <div class="reviews__bar-now">
+                <span>★★★</span>
+                <progress value="7" max="100"></progress>
+                <span>7%</span>
+            </div>
+            <div class="reviews__bar-now">
+                <span>★★</span>
+                <progress value="2" max="100"></progress>
+                <span>2%</span>
+            </div>
+            <div class="reviews__bar-now">
+                <span>★</span>
+                <progress value="1" max="100"></progress>
+                <span>1%</span>
+            </div>
+        </div>
+        <p class="reviews__footer">Trusted by leading companies</p>
+    </section>
+</body>
+</html>
